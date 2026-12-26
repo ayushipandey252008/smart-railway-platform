@@ -1,0 +1,14 @@
+*.pt
+!person_detection/best.pt
+*.onnx
+*.engine
+*.pth
+*.mp4
+runs/
+person_detection/*.json
+person_detection/*.md
+person_detection/*.yaml
+person_detection/*.csv
+person_detection/*.png
+!README.md
+!.gitignore

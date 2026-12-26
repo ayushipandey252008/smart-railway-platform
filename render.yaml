@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: smart-railway-api
+    runtime: docker
+    plan: standard
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: RAILWAY_JWT_SECRET
+        generateValue: true

@@ -1,0 +1,15 @@
+fastapi
+python-multipart
+uvicorn
+pydantic
+PyJWT
+bcrypt
+ultralytics
+opencv-python-headless
+pillow
+alembic
+sqlalchemy
+httpx
+pytest
+requests
+websockets

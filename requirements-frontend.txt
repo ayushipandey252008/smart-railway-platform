@@ -1,0 +1,12 @@
+streamlit>=1.31
+pandas
+plotly
+opencv-python-headless
+pillow
+folium
+streamlit-folium
+fpdf2
+requests
+websockets
+pytest
+httpx

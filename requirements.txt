@@ -1,0 +1,3 @@
+# Streamlit Community Cloud installs this file.
+# Local / Render API: also install requirements-backend.txt
+-r requirements-frontend.txt

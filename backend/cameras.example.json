@@ -1,0 +1,11 @@
+{
+  "cameras": [
+    {
+      "id": "CAM-01",
+      "uri": "file:ai/models/person_detection/sample_crossing.mp4",
+      "station": "New Delhi",
+      "platform": "Platform 1",
+      "loop": true
+    }
+  ]
+}
