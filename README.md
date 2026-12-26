@@ -96,3 +96,7 @@ What is in the product: `FEATURES.md`. Operator walkthrough: `DEMO_GUIDE.md`.
   download.
 - If `streamlit-folium`/`folium` aren't available, the Station Overview map
   automatically falls back to a styled Plotly map.
+
+## Team
+- Ananya Pattnayak: Streamlit front end
+- Ayushi Pandey: Backend
